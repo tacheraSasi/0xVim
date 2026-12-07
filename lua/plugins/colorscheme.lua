@@ -42,19 +42,11 @@ local function omarchy_colorscheme()
   return nil
 end
 
--- On Omarchy, Neovide always opens with `aether` and the terminal follows the
--- active Omarchy theme. On any other system (macOS, plain Linux, a fresh
--- machine without Omarchy) there is no Omarchy state to read, so default to
--- `aether` everywhere instead of silently leaving Neovim on its default theme.
+-- Follow the active Omarchy theme when one is available. Everywhere else,
+-- including macOS, plain Linux and fresh machines, Cyberdream is the default
+-- so Neovim never falls back to its built-in theme.
 local function desired_colorscheme()
-  local omarchy = omarchy_colorscheme()
-  if omarchy then
-    if vim.g.neovide then
-      return 'aether'
-    end
-    return omarchy
-  end
-  return 'aether'
+  return omarchy_colorscheme() or 'cyberdream'
 end
 
 local function apply_omarchy_theme()
