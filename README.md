@@ -201,6 +201,9 @@ A modular Neovim configuration designed for developers coming from VS Code. Ever
 | `<space>tt` | Theme picker (Telescope, live preview) |
 | `<space>tr` | Re-apply the current Omarchy theme |
 
+Cyberdream is the default when no Omarchy theme is active. On Omarchy, Neovim
+follows the active Omarchy theme.
+
 Every colorscheme installed in `lua/plugins/colorscheme.lua` shows up in the
 picker: catppuccin, tokyonight, gruvbox, kanagawa, monokai-pro, sonokai,
 edge, nord, cyberdream, melange, gruvbox-material, github-*, zenbones,

@@ -948,21 +948,17 @@ Sessions auto-save on exit. To disable for a particular session, use
 
 ## 18. Themes
 
-Default is **Catppuccin Mocha**. Several more are installed.
+Default is **Cyberdream** (`muted` variant) when no Omarchy theme is active.
+On Omarchy, Neovim follows the active Omarchy theme.
 
-| Key | Theme |
-|-----|-------|
+| Key | Action |
+|-----|--------|
 | `<Space>tt` | Live picker (preview as you arrow through) |
-| `<Space>tc` | Catppuccin (Mocha) — **default** |
-| `<Space>to` | Tokyo Night |
-| `<Space>tv` | VSCode |
-| `<Space>tg` | Gruvbox |
-| `<Space>tD` | Dracula |
-| `<Space>tn` | Nord |
+| `<Space>tr` | Re-apply the current Omarchy theme |
 
-To make a different theme the default, edit
-`lua/plugins/colorscheme.lua` — move the `vim.cmd.colorscheme 'catppuccin'`
-line to your preferred theme's config block.
+To make a different theme the default, change the fallback in
+`desired_colorscheme()` in `lua/plugins/colorscheme.lua` from `'cyberdream'`
+to the colorscheme you want. On Omarchy, the active Omarchy theme still wins.
 
 ---
 
